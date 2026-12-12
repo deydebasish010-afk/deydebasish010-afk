@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 144 144" width="144" height="144" role="img" aria-labelledby="title">
+  <title id="title">Shree Boutique</title>
+  <defs>
+<linearGradient id="blue" x2=".34" y2="1"><stop offset="0%" stop-color="#fff7da" stop-opacity="1"/><stop offset="50%" stop-color="#ffcd85" stop-opacity="1"/><stop offset="100%" stop-color="#fb5843" stop-opacity="1"/></linearGradient><radialGradient id="base" ><stop offset="0%" stop-color="#46151d" stop-opacity="1"/><stop offset="50%" stop-color="#0e151c" stop-opacity="1"/><stop offset="100%" stop-color="#090b12" stop-opacity="1"/></radialGradient>
+  </defs>
+  <path d="M23 1H143V121L121 143H1V23Z" fill="url(#base)" opacity="1" stroke="#485562" stroke-width="1.65"/>
+  <path fill="none" stroke="#fb5843" stroke-width="3.4" opacity="1" d="M2 54V23L23 2H57M142 90V121L121 142H91"/>
+  <path fill="none" stroke="#e69759" stroke-width="2" opacity="0.62" d="M131 19H102M131 25H115M14 123H35M14 117H25"/>
+  <g transform="translate(72 72)" opacity="1"><circle r="57" fill="none" stroke="#ffcd85" stroke-width="1" opacity="0.39"/><circle r="60" fill="none" stroke="#ffcd85" stroke-width="1.5" opacity="0.71" stroke-dasharray="1 6"/><path fill="#e69759" opacity="1" d="M53.8 -4.7 A54 54 0 0 1 40.1 36.1L40.9 36.8 A55 55 0 0 0 54.8 -4.8Z"/><path fill="#e69759" opacity="1" d="M-53.8 4.7 A54 54 0 0 1 -40.1 -36.1L-40.9 -36.8 A55 55 0 0 0 -54.8 4.8Z"/></g>
+  <g transform="translate(8 9)" opacity="1"><g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M34 45H95L102 101H26Z" fill="#46151d" stroke="url(#blue)" stroke-width="4"/>
+    <path d="M50 51V39C50 16 78 16 78 39V51" stroke="#ffcd85" stroke-width="4.5" fill="none"/>
+    <path d="M64 90Q43 90 40 68Q61 70 64 90ZM64 90Q85 90 88 68Q67 70 64 90Z" fill="#91262b" stroke="#ffcd85" stroke-width="3"/>
+    <path d="M64 89Q46 71 64 56Q82 71 64 89Z" fill="#ea553a" stroke="#fff1c6" stroke-width="3"/>
+    <path d="M94 17Q96 28 105 29Q96 30 94 41Q93 30 83 29Q93 28 94 17Z" fill="#ffe1a1"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 144 144" width="144" height="144" role="img" aria-labelledby="title">
+  <title id="title">LearnSphere</title>
+  <defs>
+<linearGradient id="blue" x2=".34" y2="1"><stop offset="0%" stop-color="#fff7da" stop-opacity="1"/><stop offset="50%" stop-color="#85faff" stop-opacity="1"/><stop offset="100%" stop-color="#43a7bb" stop-opacity="1"/></linearGradient><radialGradient id="base" ><stop offset="0%" stop-color="#003955" stop-opacity="1"/><stop offset="50%" stop-color="#0e151c" stop-opacity="1"/><stop offset="100%" stop-color="#090b12" stop-opacity="1"/></radialGradient>
+  </defs>
+  <path d="M23 1H143V121L121 143H1V23Z" fill="url(#base)" opacity="1" stroke="#485562" stroke-width="1.65"/>
+  <path fill="none" stroke="#43a7bb" stroke-width="3.4" opacity="1" d="M2 54V23L23 2H57M142 90V121L121 142H91"/>
+  <path fill="none" stroke="#27e8ff" stroke-width="2" opacity="0.62" d="M131 19H102M131 25H115M14 123H35M14 117H25"/>
+  <g transform="translate(72 72)" opacity="1"><circle r="57" fill="none" stroke="#85faff" stroke-width="1" opacity="0.39"/><circle r="60" fill="none" stroke="#85faff" stroke-width="1.5" opacity="0.71" stroke-dasharray="1 6"/><path fill="#27e8ff" opacity="1" d="M53.8 -4.7 A54 54 0 0 1 40.1 36.1L40.9 36.8 A55 55 0 0 0 54.8 -4.8Z"/><path fill="#27e8ff" opacity="1" d="M-53.8 4.7 A54 54 0 0 1 -40.1 -36.1L-40.9 -36.8 A55 55 0 0 0 -54.8 4.8Z"/></g>
+  <g transform="translate(8 9)" opacity="1"><g stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="64" cy="51" r="24" fill="#003955" stroke="url(#blue)" stroke-width="3.6"/>
+    <ellipse cx="64" cy="51" rx="11" ry="24" fill="none" stroke="#27e8ff" stroke-width="2.4" transform="rotate(20 64 51)"/>
+    <path d="M43 41Q58 53 87 55M41 51Q60 65 83 63" fill="none" stroke="#27e8ff" stroke-width="2.4"/>
+    <ellipse cx="64" cy="50" rx="46" ry="12" fill="none" stroke="#baf4ff" stroke-width="3" transform="rotate(-24 64 50)"/>
+    <circle cx="96" cy="46" r="5" fill="#f6fcff"/>
+    <path d="M20 73V93Q40 91 64 105Q88 91 108 93V73" fill="#0c3846" stroke="#43a7bb" stroke-width="3.5"/>
+    <path d="M64 99Q49 86 28 85V65Q48 66 64 81Q80 66 100 65V85Q79 86 64 99Z" fill="#025676" stroke="#85faff" stroke-width="3.8"/>
+    <path d="M64 81V98" stroke="#e1fbff" stroke-width="3.5"/>
+  </g>
+</g>
+</svg>

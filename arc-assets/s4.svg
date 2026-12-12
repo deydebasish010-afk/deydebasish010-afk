@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 44 28" width="44" height="28" role="img" aria-labelledby="title">
+  <title id="title">Section 4</title>
+  <path d="M7 1H43V20L36 27H0V8Z" fill="#121b23" opacity="1" stroke="#39424b" stroke-width="0.8"/>
+  <path d="M0 8L7 1H14L0 15Z" fill="#f35540" opacity="1"/>
+  <path fill="none" stroke="#cf962f" stroke-width="1" opacity="1" d="M30 26H36L42 20"/>
+  <path fill="#f4c786" aria-label="04" d="M17.1 20.2Q15.7 20.2 14.6 19.4Q13.6 18.7 13 17.3Q12.4 15.8 12.4 13.9Q12.4 11.9 13 10.5Q13.6 9.1 14.6 8.3Q15.7 7.5 17.1 7.5Q18.5 7.5 19.5 8.3Q20.6 9.1 21.1 10.5Q21.7 11.9 21.7 13.9Q21.7 15.8 21.1 17.3Q20.6 18.7 19.5 19.4Q18.5 20.2 17.1 20.2ZM13.9 13.9Q13.9 15.1 14.1 16Q14.4 17 14.8 17.6L18.2 9.2Q17.7 8.9 17.1 8.9Q16.1 8.9 15.4 9.5Q14.7 10.1 14.3 11.2Q13.9 12.3 13.9 13.9ZM17.1 18.9Q18 18.9 18.7 18.3Q19.4 17.7 19.8 16.5Q20.2 15.4 20.2 13.9Q20.2 12.7 20 11.7Q19.7 10.8 19.3 10.1L15.8 18.6Q16.4 18.9 17.1 18.9ZM30.1 20V17.2H24.2V16L29.8 7.7H31.5V15.8H33.3V17.2H31.5V20ZM25.8 15.8H30.1V9.5Z"/>
+</svg>
